@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Jitender Sharma 👋
 
-<!--
-**jitendersharma-dev/jitendersharma-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **WordPress & Frontend Developer** | Elementor Pro | Astra Theme  
+I build fast, SEO-friendly, and animated websites with smooth UX.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔨 Skills
+- WordPress (Astra, Elementor Pro, Customization)
+- Frontend: HTML, CSS, JavaScript
+- Motion: Lottie Animations, Elementor Motion Effects
+- Performance: Core Web Vitals, SEO, PageSpeed Optimization
+- Tools: Git, GitHub, LocalWP, Hostinger, MySQL
+
+---
+
+### 📂 Featured Projects
+- **Portfolio Website** — Modern Elementor portfolio with animations  
+- **Trailing Animation Demo** — Smooth image follow effect built in WordPress  
+- **Client Landing Page** — Optimized Elementor build  
+
+*(More projects coming — stay tuned!)*
+
+---
+
+### 🌐 Connect
+- 🌍 [Portfolio Website](https://your-portfolio-link.com)  
+- 💼 [LinkedIn](https://linkedin.com/in/your-link)  
+- 📧 [Email](mailto:youremail@gmail.com)  
+
+⭐️ Feel free to check my repositories and connect with me!
